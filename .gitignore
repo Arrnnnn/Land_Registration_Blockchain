@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+client/node_modules/
+government-portal/node_modules/
+inspector-portal/node_modules/
+user-portal/node_modules/
+
+# Build outputs
+client/build/
+government-portal/build/
+inspector-portal/build/
+user-portal/build/
+
+# Hardhat / Solidity
+cache/
+artifacts/
+client/src/artifacts/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+government-portal/.env
+inspector-portal/.env
+user-portal/.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+coverage/
